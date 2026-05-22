@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# logs
+*.log
+dev.log
+npm-debug.log*
+
+# env
+.env
+.env.local
+.env*.local
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# misc
+.eslintcache
+_ref_*.html
